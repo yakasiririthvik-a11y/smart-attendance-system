@@ -1,0 +1,15 @@
+# Personal data created when the app runs: never upload face photos or records
+students/
+encodings/
+*.db
+attendance_export_*.xlsx
+query_result_*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
